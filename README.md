@@ -143,6 +143,12 @@ More: [AI Mock Interviewer](https://github.com/HarshitMangal/Ai_interview) (resu
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshitMangal&theme=tokyo-night&hide_border=true&area=true&radius=12" width="92%" alt="Contribution graph" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshitMangal/HarshitMangal/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshitMangal/HarshitMangal/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/HarshitMangal/HarshitMangal/output/github-contribution-grid-snake.svg" width="92%" />
+</picture>
+
 </div>
 
 ## Let's talk
